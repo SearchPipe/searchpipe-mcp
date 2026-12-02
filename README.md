@@ -1,11 +1,11 @@
 # SearchPipe Integrations
 
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://modelcontextprotocol.io/)
-[![SearchPipe](https://img.shields.io/badge/Powered%20by-SearchPipe-green)](https://searchpipe.tech)
+[![SearchPipe](https://img.shields.io/badge/Powered%20by-SearchPipe-green)](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral)
 [![Verified on Appside](https://mcp.appside.build/mcp-servers/searchpipe/badge.svg)](https://mcp.appside.build/mcp-servers/searchpipe/)
 [![SearchPipe/searchpipe-mcp MCP server](https://glama.ai/mcp/servers/SearchPipe/searchpipe-mcp/badges/score.svg)](https://glama.ai/mcp/servers/SearchPipe/searchpipe-mcp)
 
-Official integration packages for [SearchPipe](https://searchpipe.tech) — a web search API and MCP server for developers building AI agents.
+Official integration packages for [SearchPipe](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral) — a web search API and MCP server for developers building AI agents.
 
 This repository contains:
 
@@ -14,7 +14,7 @@ This repository contains:
 - **[Python SDK](sdks/python/)** — `pip install searchpipe`, official thin client over the Search API
 - **[TypeScript SDK](sdks/typescript/)** — `npm install searchpipe`, official zero-dependency client (ESM + CJS)
 
-> The SearchPipe server itself is a managed service at [searchpipe.tech](https://searchpipe.tech). Self-hosting is available on request.
+> The SearchPipe server itself is a managed service at [searchpipe.tech](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral). Self-hosting is available on request.
 
 ## MCP Access (Remote)
 
@@ -109,7 +109,7 @@ Both default to `https://searchpipe.tech` and read the key from `SEARCHPIPE_API_
 
 ## Getting an API Key
 
-1. Sign up at [searchpipe.tech](https://searchpipe.tech)
+1. Sign up at [searchpipe.tech](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral)
 2. Verify your email
 3. Go to Dashboard → API Keys → copy your `sp-` key
 4. New accounts receive free credits to try the service
@@ -132,8 +132,8 @@ Run a web search with optional AI-generated answer.
 
 ## Links
 
-- **Website**: [searchpipe.tech](https://searchpipe.tech)
-- **API Docs**: [searchpipe.tech/docs](https://searchpipe.tech/docs)
+- **Website**: [searchpipe.tech](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral)
+- **API Docs**: [searchpipe.tech/docs](https://searchpipe.tech/docs?utm_source=github-readme&utm_medium=referral)
 - **MCP Endpoint**: `https://searchpipe.tech/mcp/`
 
 ## License
