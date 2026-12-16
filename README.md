@@ -1,4 +1,6 @@
 # SearchPipe Integrations
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-searchpipe-searchpipe-mcp-5fb4e75e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-searchpipe-searchpipe-mcp-5fb4e75e)
+
 
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://modelcontextprotocol.io/)
 [![SearchPipe](https://img.shields.io/badge/Powered%20by-SearchPipe-green)](https://searchpipe.tech?utm_source=github-readme&utm_medium=referral)
